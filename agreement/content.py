@@ -42,7 +42,7 @@ CONSULTANT = {
     "name": "Abhijit Barua",
     "phone": "9706086149",
     "email": "abhijitbarua9191@gmail.com",
-    "address": "V-16 Silver Oak Prive, Rajarhat Main Road, Kolkata, 7000136",
+    "address": "V-16 Silver Oak Prive, Rajarhat Main Road, Kolkata, 700136",
 }
 
 TITLE = "BUSINESS DEVELOPMENT & CONSULTING AGREEMENT"
@@ -59,15 +59,16 @@ PARTIES_INTRO = (
 PARTY_COMPANY = (
     "**BHAMA VISION**, a digital services firm having its principal place of "
     "business at B-247, Block D, Swaroop Nagar, Bhalswa, Delhi, 110042, India "
-    "(Phone: 087504 99864), acting through its duly authorised signatory "
-    "(hereinafter referred to as the \u201cCompany\u201d or \u201cBhama Vision\u201d), "
-    "which expression shall, unless repugnant to the context, include its "
-    "successors and permitted assigns, of the **FIRST PART**;"
+    "(Phone: 087504 99864), acting through its authorised signatory, "
+    "**Mr. Prafull Kumar Sharma** (hereinafter referred to as the "
+    "\u201cCompany\u201d or \u201cBhama Vision\u201d), which expression shall, unless "
+    "repugnant to the context, include its successors and permitted assigns, "
+    "of the **FIRST PART**;"
 )
 
 PARTY_CONSULTANT = (
     "**Mr. Abhijit Barua**, residing at V-16 Silver Oak Prive, Rajarhat Main "
-    "Road, Kolkata, 7000136 (Phone: 9706086149; Email: "
+    "Road, Kolkata, 700136 (Phone: 9706086149; Email: "
     "abhijitbarua9191@gmail.com) (hereinafter referred to as the "
     "\u201cConsultant\u201d), which expression shall, unless repugnant to the "
     "context, include his heirs and permitted assigns, of the **SECOND PART**."

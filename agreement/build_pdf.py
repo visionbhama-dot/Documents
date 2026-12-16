@@ -217,8 +217,7 @@ def signature_section():
     col_w = (CONTENT_W - 30) / 2.0
     left = [Paragraph("FOR BHAMA VISION", S["sig_head"]), Spacer(1, 2),
             sig_field_table([
-                ("Authorised Signatory", None),
-                ("Name", None),
+                ("Name", "Prafull Kumar Sharma"),
                 ("Designation", None),
                 ("Signature", None),
                 ("Date", None),

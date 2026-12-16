@@ -303,8 +303,7 @@ def build_docx(path):
     sig.columns[0].width = Cm(8.3)
     sig.columns[1].width = Cm(8.3)
     _sig_block_cell(sig.cell(0, 0), "FOR BHAMA VISION", [
-        ("Authorised Signatory", None),
-        ("Name", None),
+        ("Name", "Prafull Kumar Sharma"),
         ("Designation", None),
         ("Signature", None),
         ("Date", None),

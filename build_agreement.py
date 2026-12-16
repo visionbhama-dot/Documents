@@ -37,16 +37,15 @@ Verification notes (external - NOT part of the agreement)
 Please review and verify the following before the agreement is signed:
 
 1. CONSULTANT PIN CODE
-   The consultant's address was recorded exactly as supplied:
-       V-16 Silver Oak Prive, Rajarhat Main Road, Kolkata, 7000136
-   Indian PIN codes are normally six digits. "7000136" has seven digits
-   (Kolkata Rajarhat is commonly 700135 / 700136). This was intentionally
-   left unchanged. Please confirm the correct PIN code and update the
-   agreement before signing.
+   The consultant's address is now recorded as:
+       V-16 Silver Oak Prive, Rajarhat Main Road, Kolkata, 700136
+   This uses the corrected six-digit PIN (700136) as confirmed. Please
+   verify it is accurate before signing.
 
 2. AUTHORISED SIGNATORY
-   The authorised signatory's name and designation for BHAMA VISION are
-   left as fillable fields by design - fill them in before signing.
+   BHAMA VISION's authorised signatory is pre-filled as Mr. Prafull Kumar
+   Sharma. Only the designation and date remain as fillable fields - fill
+   them in before signing.
 
 3. EFFECTIVE DATE
    The agreement commences on the signing date; fill the day/month/year on
