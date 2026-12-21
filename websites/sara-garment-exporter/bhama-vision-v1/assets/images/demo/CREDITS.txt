@@ -1,0 +1,33 @@
+Demo images: Unsplash License (https://unsplash.com/license).
+Original photo for each file:
+
+hero-heritage-saree.jpg  ->  https://images.unsplash.com/photo-1618901185975-d59f7091bcfe
+about-saree.jpg  ->  https://images.unsplash.com/photo-1610030469983-98e550d6193c
+hero-export-port.jpg  ->  https://images.unsplash.com/photo-1578575437130-527eed3abbec
+about-tailor.jpg  ->  https://images.unsplash.com/photo-1584184924103-e310d9dc82fc
+about-design.jpg  ->  https://images.unsplash.com/photo-1581092160562-40aa08e78837
+export-containers.jpg  ->  https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3
+export-warehouse.jpg  ->  https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d
+showroom.jpg  ->  https://images.unsplash.com/photo-1441986300917-64674bd600d8
+runway.jpg  ->  https://images.unsplash.com/photo-1605289355680-75fb41239154
+p-pink-silk-saree.jpg  ->  https://images.unsplash.com/photo-1617627143750-d86bc21e42bb
+p-black-silk-saree.jpg  ->  https://images.unsplash.com/photo-1610030469668-8e9f641aaf27
+p-mint-tissue-saree.jpg  ->  https://images.unsplash.com/photo-1609748340041-f5d61e061ebc
+p-green-kurti-set.jpg  ->  https://images.unsplash.com/photo-1597983073493-88cd35cf93b0
+p-ivory-anarkali.jpg  ->  https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b
+p-mustard-kaftan.jpg  ->  https://images.unsplash.com/photo-1605763240000-7e93b172d754
+p-emerald-maxi.jpg  ->  https://images.unsplash.com/photo-1609357605129-26f69add5d6e
+p-coral-resort-dress.jpg  ->  https://images.unsplash.com/photo-1596783074918-c84cb06531ca
+p-wine-shirt-dress.jpg  ->  https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03
+p-blue-check-suit.jpg  ->  https://images.unsplash.com/photo-1594938298603-c8148c4dae35
+p-smart-casual-set.jpg  ->  https://images.unsplash.com/photo-1593030761757-71fae45fa0e7
+p-cotton-tees.jpg  ->  https://images.unsplash.com/photo-1489987707025-afc232f7ea0f
+p-denim-stack.jpg  ->  https://images.unsplash.com/photo-1604176354204-9268737828e4
+p-denim-jeans.jpg  ->  https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0
+p-knitwear.jpg  ->  https://images.unsplash.com/photo-1517677208171-0bc6725a3e60
+g-rack-earth.jpg  ->  https://images.unsplash.com/photo-1445205170230-053b83016050
+g-rack-prints.jpg  ->  https://images.unsplash.com/photo-1612423284934-2850a4ea6b0f
+g-shirts-pastel.jpg  ->  https://images.unsplash.com/photo-1626497764746-6dc36546b388
+g-boutique.jpg  ->  https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5
+g-hangers-floral.jpg  ->  https://images.unsplash.com/photo-1520006403909-838d6b92c22e
+g-rack-neutral.jpg  ->  https://images.unsplash.com/photo-1585914924626-15adac1e6402
