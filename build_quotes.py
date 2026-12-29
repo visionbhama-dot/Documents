@@ -474,7 +474,16 @@ class Quote:
         self._para(self.q["summary"], "Noto", 10.5, MARGIN, self.max_w, 15.5)
         # Sections
         for sec in self.q["sections"]:
-            self._section_title(sec["heading"])
+            # Optional short explanation shown above the bullets; keep it on
+            # the same page as its heading.
+            keep = 74
+            if sec.get("intro"):
+                keep += len(self._wrap(sec["intro"], "Noto", 10,
+                                       self.max_w)) * 14.5 + 8
+            self._section_title(sec["heading"], keep=keep)
+            if sec.get("intro"):
+                self._para(sec["intro"], "Noto", 10, MARGIN, self.max_w, 14.5)
+                self.y -= 8
             self._bullets(sec["items"], muted=sec.get("muted", False))
         # Support
         if self.q["support"]:
